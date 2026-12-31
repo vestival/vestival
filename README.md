@@ -33,7 +33,7 @@
 ### Latest writing
 
 - [Importing an EKS Cluster You Already Run: What Changes and What Stays](https://dev.to/vestival/importing-an-eks-cluster-you-already-run-what-changes-and-what-stays-5g09)
-- [Four agents, four issues, five minutes. Three of them stopped and asked me for data](https://dev.to/vestival/four-agents-four-issues-five-minutes-three-of-them-stopped-and-asked-me-for-data-45oe)
+- [Four agents, four issues, five minutes. Two of them stopped and asked me for data](https://dev.to/vestival/four-agents-four-issues-five-minutes-three-of-them-stopped-and-asked-me-for-data-45oe)
 - [After 15 years of VS Code, I gave my backlog to parallel agents in Orca](https://dev.to/vestival/after-15-years-of-vs-code-i-gave-my-backlog-to-parallel-agents-in-orca-2e45)
 - [Disabling a user in Rancher leaves every binding in place. Remove the membership if you mean](https://dev.to/vestival/disabling-a-user-in-rancher-leaves-every-binding-in-place-remove-the-membership-if-you-mean-12c4)
 - [I ran two skill scanners on my own agent skills. One said do not install.](https://dev.to/vestival/i-ran-two-skill-scanners-on-my-own-agent-skills-one-said-do-not-install-59hk)
